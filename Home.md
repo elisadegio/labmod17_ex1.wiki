@@ -19,11 +19,11 @@ Seleziono i vertici interessati e clicco su CONNECT, ottenendo un rettangolo.
 
 Estrudo il rettangolo ottenuto selezionando la superficie e cliccando su EXTRUDE.
 
-https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/4_extrude.png
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/4_extrude.png)
 
 Per modificare l'inclinazione del parallelepipedo ottenuto inserisco un loop e, dopo aver selezionato i vertici dell'estremo destro della figura, li sposto verso il basso.
 
-https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/5_aggiungo%20loop%20e%20sposto%20vertici.png
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/5_aggiungo%20loop%20e%20sposto%20vertici.png)
 
 Con il comando BEVEL creo una superficie di appoggio per la sfera, che inseriremo successivamente.
 
@@ -40,7 +40,7 @@ Unisco la spera e il manico del mestolo con ATTACH.
 Inserisco un loop in orizzontale.
 Seleziono la superficie al di sopra del loop e la cancello.
 
-https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/8_loop%20e%20canc.png
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/8_loop%20e%20canc.png)
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/9_canc%20parte%20alta.png)
 
