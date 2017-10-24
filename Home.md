@@ -9,7 +9,6 @@ In questo caso, inserisci solamente la foto con vista dall'alto e dal lato lungo
 Creo un cilindro con 12 facce e lo inclino in base all'immagine di riferimento. 
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/2_cilindro%20e%20inclino.png)
-
 **3.Modellazione manico**
 
 Converto il cilindro in EDITABLE POLY.
