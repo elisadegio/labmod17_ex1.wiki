@@ -44,6 +44,7 @@ Seleziono la superficie al di sopra del loop e la cancello.
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/9_canc%20parte%20alta.png)
 
 Selezione la porzione di sfera rimasta e applico SHELL.
+
 N.B. APPLICO SHELL SOLO ALLA PORZIONE DI SFERA E NON ALL'INTERO OGGETTO
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/10_c_shell.png)
