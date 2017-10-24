@@ -1,6 +1,6 @@
 **1.Inserisco 3 viste dell'oggetto**
 
-In questo caso, inserisci solamente la foto con vista dall'alto e dal lato lungo. Sono sufficienti per poter modellare questo oggetto 
+Inserisco solamente la foto con vista dall'alto e dal lato lungo. Sono sufficienti per poter modellare questo oggetto. 
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/1_foto.png)
 
@@ -53,9 +53,12 @@ Aggiungo i loop evidenziati nello screen sottostante per delineare meglio la for
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/11_d_aggiungo%20loop.png)
 
 **5.Oggetto terminato**
+
 Applico il TURBOSMOOTH all'intero oggetto
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/12_d_turbosmooth.png)
+
+N.B. Osserva bene gli screen! Sono indicati i parametri di riferimento delle trasformazioni applicate!
 
 
 
