@@ -53,17 +53,27 @@ Aggiungo i loop evidenziati nello screen sottostante per delineare meglio la for
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/11_d_aggiungo%20loop.png)
 
-**5.Oggetto terminato**
+**5.Modellazione gancetto**
+
+Inserisco due loop sulla base del manico
+
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/13_loop.png)
+
+Estrudo le facce evidenziate.
+
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/14_d_extrude.png)
+
+Applico BRIDGE e aggiungo dei loop per dare la forma desiderata.
+
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/15_bridge%20e%20loop.png)
+
+![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/16_vista%20finale%20gancetto.png)
+
+**6.Oggetto terminato**
 
 Applico il TURBOSMOOTH all'intero oggetto
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/12_d_turbosmooth.png)
-
-**6.Modellazione gancetto**
-
-Inserisco due loop sulla base del manico
-
-
 
 N.B. Osserva bene gli screen! Sono indicati i parametri di riferimento delle trasformazioni applicate!
 
