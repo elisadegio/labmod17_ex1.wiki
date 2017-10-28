@@ -59,6 +59,12 @@ Applico il TURBOSMOOTH all'intero oggetto
 
 ![](https://github.com/elisadegio/labmod17_ex1/blob/master/img/tutorial/12_d_turbosmooth.png)
 
+**6.Modellazione gancetto**
+
+Inserisco due loop sulla base del manico
+
+
+
 N.B. Osserva bene gli screen! Sono indicati i parametri di riferimento delle trasformazioni applicate!
 
 
